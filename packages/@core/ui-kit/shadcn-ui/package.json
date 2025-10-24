@@ -47,9 +47,9 @@
     "@vben-core/shared": "workspace:*",
     "@vben-core/typings": "workspace:*",
     "@vueuse/core": "^11.0.3",
-    "class-variance-authority": "^0.7.0",
-    "lucide-vue-next": "^0.439.0",
-    "radix-vue": "^1.9.5",
-    "vue": "^3.5.3"
+    "class-variance-authority": "^0.7.1",
+    "lucide-vue-next": "^0.546.0",
+    "radix-vue": "^1.9.17",
+    "vue": "^3.5.22"
   }
 }
